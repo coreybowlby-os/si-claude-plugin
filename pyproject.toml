@@ -22,18 +22,18 @@ dependencies = [
     # Upper bounds: a new major version should arrive as a reviewable PR, not
     # silently on the next install. tests/test_live_sdk_smoke.py checks a
     # candidate major against the real APIs before a bound is raised.
-    "anthropic>=2.3.0,<3",
+    "anthropic>=2.11.0,<3",
     "openai>=3.41.0,<4",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=9.1.1",
+    "pytest>=9.2.0",
     "pytest-asyncio>=1.4.0",
     "pytest-cov>=7.1.0",
-    "pytest-mock>=3.16.0",
+    "pytest-mock>=3.17.0",
     "ruff>=0.17.0",
-    "mypy>=2.4.0",
+    "mypy>=2.4.1",
     "pyyaml>=6.0.3",
 ]
 
